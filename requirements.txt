@@ -1,0 +1,30 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Runtime environment for the research notebooks in this repository.
+#
+# QuantLab (https://github.com/sefaav/QuantLab) supplies the data pipeline,
+# hedge-ratio / spread / ADF diagnostics, execution-cost model, accounting
+# engine, risk metrics and bootstrap tooling. It is pinned to the exact commit
+# the studies were executed against so that results are reproducible.
+#
+# Install (Python 3.12 or 3.13):
+#     python -m venv .venv && . .venv/bin/activate   # Windows: .venv\Scripts\Activate.ps1
+#     pip install -r requirements.txt
+quantlab[yahoo] @ git+https://github.com/sefaav/QuantLab.git@62384eb475c93e90aeab8de1654d16d4aa0e0860
+
+# Notebook execution
+jupyter>=1.0
+nbformat>=5.11
+nbclient>=0.10
+ipykernel>=6.29
+
+# Direct dependencies of the study code (also pulled in by QuantLab, listed for clarity)
+numpy>=2.0
+pandas>=2.2
+scipy>=1.11
+statsmodels>=0.14
+matplotlib>=3.8
+pyarrow>=14.0
+yfinance>=0.2.40
+
+# Unit tests for the study helpers
+pytest>=8.0

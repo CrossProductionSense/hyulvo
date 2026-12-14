@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# QuantLab cache lock files (the Parquet snapshot itself is committed)
+*.parquet.lock
+pairs_trading_stationarity/data/cache/**/*.tmp

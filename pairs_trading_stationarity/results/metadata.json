@@ -1,0 +1,104 @@
+{
+  "adf_threshold": 0.05,
+  "candidate_pairs": 92,
+  "data": {
+    "end": "2026-06-30",
+    "quantlab_data_hash_sha256": "4702a1aea9215375eb193fd941d6733ba23f96c3874c44bf8c23a9bbb2cf2ad7",
+    "source": "Yahoo Finance via QuantLab DataLoader",
+    "start": "2008-01-02",
+    "symbols": [
+      "XLB",
+      "XLE",
+      "XLF",
+      "XLI",
+      "XLK",
+      "XLP",
+      "XLU",
+      "XLV",
+      "XLY",
+      "EWA",
+      "EWC",
+      "EWG",
+      "EWU",
+      "EWJ",
+      "EWQ",
+      "EWH",
+      "EWS",
+      "TLT",
+      "IEF",
+      "LQD",
+      "HYG",
+      "JNK",
+      "AGG",
+      "EMB",
+      "TIP"
+    ],
+    "trading_days": 4652
+  },
+  "environment": {
+    "packages": {
+      "matplotlib": "3.11.1",
+      "numpy": "2.5.2",
+      "pandas": "3.0.5",
+      "quantlab": "0.1.0",
+      "scipy": "1.18.1",
+      "statsmodels": "0.15.0"
+    },
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.13.7",
+    "quantlab_commit": "62384eb475c93e90aeab8de1654d16d4aa0e0860"
+  },
+  "executed_at_utc": "2026-09-11T22:31:13.723521+00:00",
+  "folds": 34,
+  "pair_fold_observations": 3128,
+  "random_seed": 20260728,
+  "settings": {
+    "commission_bps": 2.0,
+    "entry_z": 2.0,
+    "exit_z": 0.5,
+    "formation_days": 252,
+    "slippage_bps": 2.0,
+    "spread_bps": 3.0,
+    "stop_z": 4.0,
+    "trading_days": 126
+  },
+  "study": "Does ADF filtering actually improve pairs-trading performance out-of-sample?",
+  "trading_window_coverage": [
+    "2008-12-31",
+    "2026-01-12"
+  ],
+  "universe": {
+    "developed_markets": [
+      "EWA",
+      "EWC",
+      "EWG",
+      "EWU",
+      "EWJ",
+      "EWQ",
+      "EWH",
+      "EWS"
+    ],
+    "fixed_income": [
+      "TLT",
+      "IEF",
+      "LQD",
+      "HYG",
+      "JNK",
+      "AGG",
+      "EMB",
+      "TIP"
+    ],
+    "us_sectors": [
+      "XLB",
+      "XLE",
+      "XLF",
+      "XLI",
+      "XLK",
+      "XLP",
+      "XLU",
+      "XLV",
+      "XLY"
+    ]
+  },
+  "unused_trailing_days": 116
+}
